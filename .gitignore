@@ -1,0 +1,28 @@
+# PostgreSQL backup files
+
+*.backup
+*.dump
+*.tar
+data/customer_segmentation_backup.sql
+
+# Temporary database exports
+
+*.tmp
+*.log
+
+# Editor and operating-system files
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python cache files
+
+**pycache**/
+*.pyc
+
+# Temporary spreadsheet files
+
+~$*.xlsx
+~$*.csv

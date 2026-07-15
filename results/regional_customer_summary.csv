@@ -1,0 +1,6 @@
+"region","customer_count","total_orders","average_orders_per_customer","total_lifetime_value","average_lifetime_value"
+"North America","10","108","10.80","12259.40","1225.94"
+"Europe","10","106","10.60","12064.40","1206.44"
+"Asia","10","100","10.00","11629.95","1163.00"
+"South America","5","51","10.20","5997.40","1199.48"
+"Africa","5","41","8.20","4562.40","912.48"
